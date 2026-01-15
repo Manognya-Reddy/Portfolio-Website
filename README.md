@@ -1,2 +1,21 @@
-# Portfolio-Website
-A simple and clean personal portfolio built using HTML, CSS, and JavaScript. It showcases my skills, certifications, and projects with subtle animations and a responsive layout.
+# Personal Portfolio Website
+
+This is my personal portfolio website built to showcase my skills, certifications, and projects.  
+The goal of this project was to create a clean, minimal, and easy-to-navigate portfolio while improving my frontend development skills.
+
+## Features
+- Welcome popup on page load
+- Smooth section reveal animations
+- Skills section with categorized cards
+- Swipeable certifications section
+- Projects section with live website links
+- Clean and minimal UI with a consistent color theme
+
+## Tech Stack
+- HTML5
+- CSS3
+- JavaScript
+- Swiper.js (for certification slider)
+
+## Preview 
+![Portfolio Preview](images/portfolio.png)
