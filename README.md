@@ -17,5 +17,9 @@ The goal of this project was to create a clean, minimal, and easy-to-navigate po
 - JavaScript
 - Swiper.js (for certification slider)
 
-## Preview 
-![Portfolio Preview](images/portfolio.png)
+## Preview
+
+<p align="center">
+  <img src="images/portfolio.png" width="700">
+</p>
+
