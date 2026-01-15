@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>MyPortfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css">
+</head>
+
+<body>
+
+<div id="pop-up">
+  <div id="popup-window">
+    <h2>Welcome</h2>
+    <p>Welcome to Manu's Portfolio</p>
+    <button id="popup-btn">Click here for portfolio</button>
+  </div>
+</div>
+
+<div id="homepage" class="hidden">
+
+  <p class="section-title">Welcome to Manu's Portfolio</p>
+
+  <div id="container" class="reveal">
+    <img src="images/pfp.jfif" id="item-1" alt="pfp">
+    <p id="item-2">
+      Hi, I’m Manognya. I’m a computer science student focused on building clean,
+      well-thought-out web experiences. I enjoy turning ideas into simple, usable
+      interfaces and learning by building projects and refining them.
+    </p>
+  </div>
+
+  <div id="skills-section" class="reveal">
+    <p class="section-title">My Skills</p>
+
+    <div id="skills">
+      <div class="skill">
+        <p><b>Programming Languages</b></p>
+        <ul>
+          <li>C</li>
+          <li>C++</li>
+          <li>Java</li>
+          <li>Python</li>
+          <li>JavaScript</li>
+        </ul>
+      </div>
+
+      <div class="skill">
+        <p><b>Web Development</b></p>
+        <ul>
+          <li>HTML & CSS</li>
+          <li>JavaScript</li>
+          <li>React.js</li>
+          <li>Responsive Design</li>
+        </ul>
+      </div>
+
+      <div class="skill">
+        <p><b>CS Fundamentals</b></p>
+        <ul>
+          <li>DSA</li>
+          <li>OOP</li>
+          <li>Operating Systems</li>
+          <li>Computer Networks</li>
+        </ul>
+      </div>
+
+      <div class="skill">
+        <p><b>Tools</b></p>
+        <ul>
+          <li>Git & GitHub</li>
+          <li>VS Code</li>
+          <li>Debugging</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div id="certification-section" class="reveal">
+    <p class="section-title">Certifications and Achievements</p>
+
+    <div class="swiper mySwiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide"><img src="images/cert1.png"></div>
+        <div class="swiper-slide"><img src="images/cert2.png"></div>
+        <div class="swiper-slide"><img src="images/cert3.png"></div>
+      </div>
+      <div class="swiper-pagination"></div>
+    </div>
+  </div>
+
+  <div class="projects-section reveal">
+    <p class="section-title">Projects</p>
+
+    <div class="projects-container">
+      <div class="project-card">
+        <img src="images/portfolio.png">
+        <h4>Portfolio Website</h4>
+        <a href="#" target="_blank">🔗 Visit</a>
+      </div>
+
+      <div class="project-card">
+        <img src="images/algo.png">
+        <h4>Algorithm Visualizer</h4>
+        <a href="#" target="_blank">🔗 Visit</a>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
