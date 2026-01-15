@@ -20,6 +20,6 @@ The goal of this project was to create a clean, minimal, and easy-to-navigate po
 ## Preview
 
 <p align="center">
-  <img src="images/portfolio.png" width="700">
+  <img src="Portfolio/images/portfolio.png" width="700">
 </p>
 
